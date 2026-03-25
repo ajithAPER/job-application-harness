@@ -1,0 +1,29 @@
+{
+  "name": "job-application-harness",
+  "version": "0.0.1",
+  "description": "Job application management tools — used by Claude Code sub-agents",
+  "license": "ISC",
+  "author": "Ajith K S",
+  "type": "module",
+  "scripts": {
+    "render:resume": "tsx scripts/render-resume.ts",
+    "render:cover-letter": "tsx scripts/render-cover-letter.ts",
+    "app:create": "tsx scripts/create-application.ts",
+    "app:list": "tsx scripts/list-applications.ts",
+    "app:status": "tsx scripts/update-status.ts",
+    "context:validate": "tsx scripts/validate-context.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@playwright/cli": "^0.1.1",
+    "puppeteer": "^22.15.0",
+    "uuid": "^11.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/uuid": "^10.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.2"
+  }
+}

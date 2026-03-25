@@ -1,0 +1,23 @@
+node_modules/
+dist/
+tmp/
+
+# Environment
+.env
+
+# Applications output (per-company, regenerable)
+applications/
+
+# PDFs (generated from source files)
+*.pdf
+
+# Playwright
+.playwright/
+.playwright-cli/
+.playwright-mcp/
+
+# Claude agent memory (conversation-specific, not shared)
+.claude/agent-memory/
+
+# Career context (personal data, local-only)
+context/
